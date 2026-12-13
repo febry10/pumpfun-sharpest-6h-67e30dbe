@@ -26,10 +26,10 @@ a fresh run; every batch of orders the bot emits is a pure function of
 the events seen so far.
 """
 
-import os
 import sys
+from pathlib import Path
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "vendor"))
+sys.path.insert(0, str(Path(__file__).resolve().parent / "vendor"))
 
 import makefun_bot  # noqa: E402
 
